@@ -62,11 +62,11 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=csanchez-cyber&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=csanchez-cyber&layout=compact&theme=github_dark&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ChanelleSnz&show_icons=true&theme=github_dark&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChanelleSnz&layout=compact&theme=github_dark&hide_border=true" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=csanchez-cyber&theme=github-dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=ChanelleSnz&theme=github-dark&hide_border=true" />
 </p>
 
 ## 🌱 En dehors du code
