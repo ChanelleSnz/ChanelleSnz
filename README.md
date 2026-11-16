@@ -10,8 +10,8 @@
 <img src="https://skillicons.dev/icons?i=python,git,github,gcp,pandas,numpy,sklearn,matlab,postgres" />
 
 ## 📊 GitHub Stats
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Chaanelle&show_icons=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaanelle&layout=compact" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=csanchez-cyber&show_icons=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=csanchez-cyber&layout=compact" />
 
 <!--
 **csanchez-cyber/csanchez-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
