@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#55050f">
+<title>Joyeux Noël – RDV à Bercy</title>
+<style>
+:root{--red:#8c0a1f;--red-dark:#55050f;--gold:#e8bd64}
+*{box-sizing:border-box}
+html{background:var(--red-dark)}
+html,body{margin:0;min-height:100%}
+body{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:28px 20px;background:radial-gradient(circle at 50% 20%,var(--red) 0,var(--red-dark) 100%) fixed;color:var(--gold);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;text-align:center}
+main{position:relative;z-index:1;width:100%;max-width:420px}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.snow i{position:absolute;top:-12px;font-style:normal;color:var(--gold);animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(108vh) translateX(18px)}}
+.small{font-size:.8rem;letter-spacing:.35em;text-transform:uppercase;opacity:.8;margin:0}
+h1{font-size:2.6rem;font-weight:300;letter-spacing:.02em;margin:.5em 0 .2em}
+h1 b{font-weight:800}
+.line{width:48px;height:1px;background:var(--gold);margin:22px auto;opacity:.9}
+.match{font-size:1.05rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin:0 0 .4em}
+.when{opacity:.85;font-size:.95rem;margin:0}
+.count{display:flex;justify-content:center;gap:6px;margin:34px 0 8px}
+.unit{min-width:68px}
+.num{font-size:2.8rem;font-weight:200;font-variant-numeric:tabular-nums;line-height:1}
+.u{font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;opacity:.75;margin-top:8px}
+.sep{font-size:2.2rem;font-weight:200;opacity:.5;line-height:1;padding-top:4px}
+.rdv{margin-top:34px;font-size:1.3rem;font-weight:700;letter-spacing:.04em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<main>
+  <p class="small">Joyeux Noël</p>
+  <h1>RDV à <b>Bercy</b></h1>
+  <div class="line"></div>
+  <p class="match">Paris Basketball · Étoile Rouge</p>
+  <p class="when">Mercredi 30 décembre · 20h45</p>
+  <div class="count" id="count">
+    <div class="unit"><div class="num" id="d">–</div><div class="u">jours</div></div>
+    <div class="sep">:</div>
+    <div class="unit"><div class="num" id="h">–</div><div class="u">heures</div></div>
+    <div class="sep">:</div>
+    <div class="unit"><div class="num" id="m">–</div><div class="u">min</div></div>
+    <div class="sep">:</div>
+    <div class="unit"><div class="num" id="s">–</div><div class="u">sec</div></div>
+  </div>
+  <div class="rdv" id="rdv"></div>
+</main>
+<script>
+const target=new Date('2026-12-30T20:45:00+01:00').getTime();
+const $=id=>document.getElementById(id);
+function tick(){
+  const diff=target-Date.now();
+  if(diff<=0){$('count').style.display='none';$('rdv').textContent="C'est l'heure, bon match ! 🏀";return}
+  const p=n=>String(n).padStart(2,'0');
+  $('d').textContent=Math.floor(diff/864e5);
+  $('h').textContent=p(Math.floor(diff/36e5)%24);
+  $('m').textContent=p(Math.floor(diff/6e4)%60);
+  $('s').textContent=p(Math.floor(diff/1e3)%60);
+}
+tick();setInterval(tick,1000);
+for(let i=0;i<40;i++){
+  const f=document.createElement('i');f.textContent='❄︎';
+  f.style.left=Math.random()*100+'%';
+  f.style.fontSize=(5+Math.random()*7)+'px';
+  f.style.opacity=(.3+Math.random()*.4).toFixed(2);
+  f.style.animationDuration=(9+Math.random()*10)+'s';
+  f.style.animationDelay=(-Math.random()*14)+'s';
+  $('snow').appendChild(f);
+}
+</script>
+</body>
+</html>
